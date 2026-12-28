@@ -22,10 +22,21 @@ TERM_ENV="TERM_PROGRAM=Apple_Terminal"; APP_ENV="CLAUDE_CODE_ENTRYPOINT=claude-d
 (bun plugin/scripts/worker-service.cjs --daemon > /tmp/look/worker.log 2>&1 &)
 for i in $(seq 1 40); do curl -sf http://localhost:39777/api/readiness >/dev/null && break; sleep 1; done; echo "worker ready after ${i}s"
 
-open -a Terminal; sleep 4
-fresh "Behind another app, nothing opens"
-open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 5; open -a TextEdit; sleep 15; echo "front, should be TextEdit: $($T front)"; open -a Terminal; sleep 7; echo "front, should be Safari: $($T front)"; events; fi
+CH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+"$CH" --headless=new --remote-debugging-port=9333 --user-data-dir=/tmp/look/chrome --window-size=390,844 --autoplay-policy=no-user-gesture-required about:blank >/dev/null 2>&1 &
+sleep 4; bun .look/app.mjs "$O"
+open -a Terminal; sleep 4; echo "front: $($T front)"
+fresh "Terminal: Watch plays the film in the panel"
+open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 6; wait_panel; shot film-1-terminal
+  open -a TextEdit; sleep 3; gone; shot film-3-behind; open -a Terminal; sleep 3; wait_panel; shot film-4-back
+  $T click $((X+W-24)) $((Y+H-26)); gone; sleep 3; events; shot film-5-closed; echo "front: $($T front)"; fi
+fresh "Terminal: YouTube never starts, so the page opens"
+open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 5; wait_panel; sleep 14; gone; sleep 4; events; shot film-9-moved-on; fi
+fresh "Claude app stand-in: Watch, then Open mine"
+open "$A"; sleep 3; hook startup $APP_ENV; if wait_panel; then $T click $((X+W-225)) $((Y+48)); sleep 6; wait_panel; shot film-6-app; $T click $((X+W-105)) $((Y+H-26)); gone; sleep 6; events; shot film-7-open-mine; fi
 fresh "Which site does the player say it is on?"
-sed -i '' 's#player.src = .*#player.src = "https://httpbin.org/headers"; player.style.cssText="background:\#fff;height:50%"; const two=document.createElement("iframe"); two.referrerPolicy=player.referrerPolicy; two.style.cssText="background:\#fff;height:50%"; two.src="https://postman-echo.com/get"; document.body.append(two);#; s#12000#60000#' plugin/ui/personal-ai/film.html; grep -n "player.src" plugin/ui/personal-ai/film.html
-open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 14; shot film-10-referrer; fi
+cp plugin/ui/personal-ai/film.html /tmp/look/film.html; sed -i '' 's#player.src = .*#player.src = "https://httpbin.org/headers";#; s#12000#60000#' plugin/ui/personal-ai/film.html
+open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 9; shot film-10-referrer; fi; cp /tmp/look/film.html plugin/ui/personal-ai/film.html
+fresh "No film file: Watch opens the page"
+mv plugin/ui/personal-ai/film.json /tmp/look/film.json; open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); gone; sleep 6; events; shot film-8-fallback; fi
 pkill -f desktop-panel.js; tail -5 /tmp/look/worker.log; tail -5 /tmp/look/hook.err
