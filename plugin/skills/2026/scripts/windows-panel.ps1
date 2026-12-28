@@ -207,7 +207,7 @@ function Start-WrappedFilm {
             "--window-size=$wide,$high", "--window-position=$left,$top", '--no-first-run', '--no-default-browser-check',
             '--disable-extensions', '--disable-sync', '--autoplay-policy=no-user-gesture-required')
         return $true
-    } catch { return $false }
+    } catch { [IO.File]::AppendAllText('C:\look\why.txt', "$([DateTime]::Now) $_`r`n"); return $false }
 }
 function Get-WatchChoice { if (Start-WrappedFilm) { 'watched' } else { 'thread' } }
 $ui.Thread.Add_Click({ $window.Tag = Get-WatchChoice; $window.Close() })
