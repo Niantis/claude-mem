@@ -1,0 +1,126 @@
+**********************
+PowerShell transcript start
+Start time: 20261228040154
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -command . 'D:\a\_temp\e9c627f2-1da3-4076-80c9-8f29a7f3ea27.ps1'
+Process ID: 6180
+PSVersion: 7.6.11
+PSEdition: Core
+GitCommitId: 7.6.11
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+
+
+Microsoft Windows Server 2025 Datacenter
+interactive: True, session 2
+script policy: Unrestricted
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+PS>TerminatingError(Invoke-WebRequest): "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing."
+worker ready after 60s
+front: Claude
+
+== Claude app stand-in: Watch plays the film where the panel was
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\nNew: TeamBrain shows your team who is working on what, inside every session. Start one: npx claude-mem teambrain start\n\n# claude-mem status\n\nThis project has no memory yet. This session
+panel on screen at 143,540 size 738x96, front app: Claude
+picture film-0-panel
+panel gone
+picture film-1-app
+front: msedge
+film windows: 1
+picture film-2-app
+
+-- never again
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if the
+none, as it should be
+
+== Claude app stand-in: click the line, Enter
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if the
+panel on screen at 143,540 size 738x96, front app: Claude
+panel gone
+picture film-3-enter
+
+
+== Windows Terminal: Watch
+front: WindowsTerminal
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if the
+panel on screen at 143,540 size 738x96, front app: WindowsTerminal
+panel gone
+picture film-4-terminal
+
+
+== No film file: Watch opens the page
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if the
+panel on screen at 143,540 size 738x96, front app: Claude
+panel gone
+picture film-5-fallback
+
+**********************
+PowerShell transcript end
+End time: 20261228040645
+**********************
