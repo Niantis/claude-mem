@@ -34,6 +34,9 @@ fresh "Terminal: YouTube never starts, so the page opens"
 open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 5; wait_panel; sleep 14; gone; sleep 4; events; shot film-9-moved-on; fi
 fresh "Claude app stand-in: Watch, then Open mine"
 open "$A"; sleep 3; hook startup $APP_ENV; if wait_panel; then $T click $((X+W-225)) $((Y+48)); sleep 6; wait_panel; shot film-6-app; $T click $((X+W-105)) $((Y+H-26)); gone; sleep 6; events; shot film-7-open-mine; fi
+fresh "Which site does the player say it is on?"
+cp plugin/ui/personal-ai/film.html /tmp/look/film.html; sed -i '' 's#player.src = .*#player.src = "https://httpbin.org/headers";#; s#12000#60000#' plugin/ui/personal-ai/film.html
+open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); sleep 9; shot film-10-referrer; fi; cp /tmp/look/film.html plugin/ui/personal-ai/film.html
 fresh "No film file: Watch opens the page"
 mv plugin/ui/personal-ai/film.json /tmp/look/film.json; open -a Terminal; sleep 1.5; hook startup $TERM_ENV; if wait_panel; then $T click $((X+290)) $((Y+H-29)); gone; sleep 6; events; shot film-8-fallback; fi
 pkill -f desktop-panel.js; tail -5 /tmp/look/worker.log; tail -5 /tmp/look/hook.err
