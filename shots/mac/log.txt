@@ -1,0 +1,65 @@
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 
+accessibility allowed: true
+worker ready after 2s
+picture app-phone-0
+phone asked before play: localhost:39777
+picture app-phone-1-story
+picture app-phone-2-film
+phone asked after play: localhost:39777, www.youtube-nocookie.com
+phone back on the story: true
+picture app-desktop-0
+desktop asked before play: localhost:39777, www.youtube-nocookie.com
+picture app-desktop-1-story
+picture app-desktop-2-film
+desktop asked after play: localhost:39777, www.youtube-nocookie.com
+desktop back on the story: true
+front: com.apple.Terminal
+
+== Terminal: Watch plays the film in the panel
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\nNew: TeamBrain shows your team who is working on what, inside every session. Start one: npx claude-mem teambrain start\n\n# claude-mem status\n\nThis project has no memory yet. This sesspanel on screen at 60,222 size 545x122, front app: com.apple.Terminal
+panel on screen at 8,33 size 720x457, front app: com.apple.Terminal
+picture film-1-terminal
+panel gone
+picture film-3-behind
+NO PANEL, front app: com.apple.Safari
+Window Server 24 {
+    Height = 24;
+    Width = 1024;
+    X = 0;
+    Y = 0;
+}
+Dock 20 {
+    Height = 768;
+    Width = 1024;
+    X = 0;
+picture film-4-back
+panel gone
+recorded: welcome, stop
+picture film-5-closed
+front: com.apple.Safari
+
+== Terminal: YouTube never starts, so the page opens
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if tpanel on screen at 60,222 size 545x122, front app: com.apple.Terminal
+panel on screen at 8,33 size 720x457, front app: com.apple.Terminal
+panel gone
+recorded: welcome, stop
+picture film-9-moved-on
+
+== Claude app stand-in: Watch, then Open mine
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if tpanel on screen at 141,480 size 738x96, front app: com.anthropic.claudefordesktop
+panel on screen at 150,119 size 720x457, front app: com.anthropic.claudefordesktop
+picture film-6-app
+panel gone
+recorded: welcome
+picture film-7-open-mine
+
+== Which site does the player say it is on?
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if tpanel on screen at 60,222 size 545x122, front app: com.apple.Terminal
+picture film-10-referrer
+
+== No film file: Watch opens the page
+"systemMessage":"☁ Cloud Sync: off · Connect your agents for sync, free for 30 days: https://cmem.ai/try-sync\n\n# claude-mem status\n\nThis project has no memory yet. This session will seed it.\n\nMemory injection starts on your second session in a project.\n\n`/learn-codebase` is available if tpanel on screen at 60,222 size 545x122, front app: com.apple.Terminal
+panel gone
+recorded: welcome, stop
+picture film-8-fallback
+[SETTINGS] Created settings file with defaults: /tmp/look/data/settings.json
